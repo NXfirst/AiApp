@@ -1,0 +1,8 @@
+[2026-03-20 06:19:24] [INFO] ==== setup-project.js =====
+[2026-03-20 06:19:24] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"2034877353293279232","transcript_path":"/root/.codebuddy/projects/workspace/2034877353293279232.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"skill":"prototype-implement","args":"移动端音乐播放器App原型，适配iOS与Android。核心页面：首页、发现页面、我的页面、完整播放页。低饱和度蓝色主色调，橙色强调色，轻拟物+极简扁平风格。"},"client":"CLI","version":"2.63.4","generation_id":"c7f8f1c3e2534da58d587e03d348e0e8","model":"default-pro"}
+[2026-03-20 06:19:24] [INFO] [PPT Setup] skill: prototype-implement
+[2026-03-20 06:19:24] [INFO] [PPT Setup] 跳过: skill 是 "prototype-implement"，不是 "ppt-implement"
+[2026-03-20 07:29:14] [INFO] ==== setup-project.js =====
+[2026-03-20 07:29:14] [DEBUG] [PPT Setup] stdin 数据: {"session_id":"2034877353293279232","transcript_path":"/root/.codebuddy/projects/workspace/2034877353293279232.jsonl","cwd":"/workspace","hook_event_name":"PreToolUse","tool_name":"Skill","tool_input":{"skill":"github-connector","args":"push https://github.com/NXfirst/aiApp.git"},"client":"CLI","version":"2.63.4","generation_id":"b3f85ce98bef441daa144de37997b4e9","model":"default-pro"}
+[2026-03-20 07:29:14] [INFO] [PPT Setup] skill: github-connector
+[2026-03-20 07:29:14] [INFO] [PPT Setup] 跳过: skill 是 "github-connector"，不是 "ppt-implement"

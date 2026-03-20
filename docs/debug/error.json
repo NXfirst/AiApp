@@ -1,0 +1,108 @@
+{
+  "sessionId": "genie-session-7a7730ee51f54471a8f3e129f51621b9",
+  "projectId": "genie-web-project",
+  "errors": [],
+  "httpErrors": [
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/album1/400/400",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3510,
+      "timestamp": 1773991273786
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/pl1/300/300",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3507,
+      "timestamp": 1773991273864
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/pl2/300/300",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3506,
+      "timestamp": 1773991273864
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/pl3/300/300",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3505,
+      "timestamp": 1773991273864
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/pl4/300/300",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3504,
+      "timestamp": 1773991273864
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/album2/400/400",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3501,
+      "timestamp": 1773991273865
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/album3/400/400",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3501,
+      "timestamp": 1773991273866
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/album4/400/400",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3513,
+      "timestamp": 1773991273880
+    },
+    {
+      "type": "fetch",
+      "method": "GET",
+      "url": "https://picsum.photos/seed/album5/400/400",
+      "status": 0,
+      "statusText": "signal is aborted without reason",
+      "requestHeaders": {},
+      "duration": 3512,
+      "timestamp": 1773991273880
+    }
+  ],
+  "resourceErrors": [],
+  "longTasks": [],
+  "url": "https://55221-7a7730ee51f54471a8f3e129f51621b9.e2b.ap-singapore.sandbox.cloudstudio.club/?_device_ua=TW96aWxsYSUyRjUuMCUyMChpUGhvbmUlM0IlMjBDUFUlMjBpUGhvbmUlMjBPUyUyMDE3XzAlMjBsaWtlJTIwTWFjJTIwT1MlMjBYKSUyMEFwcGxlV2ViS2l0JTJGNjA1LjEuMTUlMjAoS0hUTUwlMkMlMjBsaWtlJTIwR2Vja28pJTIwVmVyc2lvbiUyRjE3LjAlMjBNb2JpbGUlMkYxNUUxNDglMjBTYWZhcmklMkY2MDQuMQ%3D%3D&_t=1773990777634",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36",
+  "timestamp": 1773991282776,
+  "summary": {
+    "totalErrors": 0,
+    "totalHttpErrors": 9,
+    "totalResourceErrors": 0,
+    "totalLongTasks": 0
+  }
+}

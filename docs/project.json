@@ -1,0 +1,8 @@
+{
+  "project_type": "prototype",
+  "sub_project_type": "",
+  "name": "MelodyFlow Music Player",
+  "app_slug": "melodyflow-player",
+  "version_description": "Build music player with 4 core pages",
+  "preview_type": "mobile"
+}

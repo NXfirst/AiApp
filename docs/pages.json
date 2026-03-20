@@ -1,0 +1,22 @@
+[
+  {
+    "pageKey": "Home",
+    "title": "Home",
+    "url": "/"
+  },
+  {
+    "pageKey": "Discover",
+    "title": "Discover",
+    "url": "/discover"
+  },
+  {
+    "pageKey": "MyMusic",
+    "title": "My Music",
+    "url": "/my"
+  },
+  {
+    "pageKey": "Player",
+    "title": "Player",
+    "url": "/player"
+  }
+]

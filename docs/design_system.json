@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "project_name": "MelodyFlow Music Player",
+    "source_mode": "requirements",
+    "style": "soft-neumorphism-minimal",
+    "description": "Mobile music player with low-saturation blue theme, immersive listening atmosphere"
+  },
+  "colors": {
+    "primary": "#5B7DB1",
+    "primary_light": "#7B9ACE",
+    "primary_dark": "#3D5F8F",
+    "secondary": "#F5F7FA",
+    "accent": "#E8734A",
+    "accent_light": "#FF8E6B",
+    "background": "#FAFBFD",
+    "surface": "#FFFFFF",
+    "surface_elevated": "#FFFFFF",
+    "text_primary": "#1A2333",
+    "text_secondary": "#6B7B8F",
+    "text_tertiary": "#9EAAB8",
+    "border": "#E8ECF1",
+    "border_light": "#F0F3F7",
+    "muted_bg": "#F0F3F7",
+    "overlay": "rgba(26, 35, 51, 0.5)"
+  },
+  "typography": {
+    "font_primary": "Inter Variable, -apple-system, BlinkMacSystemFont, SF Pro Display, sans-serif",
+    "sizes": {
+      "display": "28px",
+      "h1": "22px",
+      "h2": "18px",
+      "h3": "16px",
+      "body": "14px",
+      "caption": "12px",
+      "tiny": "10px"
+    },
+    "weights": {
+      "bold": 700,
+      "semibold": 600,
+      "medium": 500,
+      "regular": 400
+    }
+  },
+  "spacing": {
+    "unit": 4,
+    "scale": [4, 8, 12, 16, 20, 24, 32, 40, 48]
+  },
+  "border_radius": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "12px",
+    "lg": "16px",
+    "xl": "20px",
+    "full": "9999px"
+  },
+  "shadows": {
+    "card": "0 2px 8px rgba(91, 125, 177, 0.08), 0 1px 3px rgba(0,0,0,0.04)",
+    "card_hover": "0 8px 24px rgba(91, 125, 177, 0.12), 0 2px 6px rgba(0,0,0,0.06)",
+    "button": "0 2px 8px rgba(232, 115, 74, 0.25)",
+    "player": "0 -4px 24px rgba(91, 125, 177, 0.15)",
+    "tab_bar": "0 -1px 8px rgba(0,0,0,0.05)"
+  },
+  "gradients": {
+    "primary": "linear-gradient(135deg, #5B7DB1 0%, #7B9ACE 100%)",
+    "accent": "linear-gradient(135deg, #E8734A 0%, #FF8E6B 100%)",
+    "player_bg": "linear-gradient(180deg, #3D5F8F 0%, #5B7DB1 50%, #7B9ACE 100%)",
+    "hero": "linear-gradient(180deg, #5B7DB1 0%, #F5F7FA 100%)"
+  },
+  "effects": {
+    "glass": "backdrop-filter: blur(20px); background: rgba(255,255,255,0.85)",
+    "neumorphic_card": "background: #FFFFFF; box-shadow: 4px 4px 12px rgba(91,125,177,0.08), -2px -2px 8px rgba(255,255,255,0.9)",
+    "neumorphic_inset": "box-shadow: inset 2px 2px 6px rgba(91,125,177,0.1), inset -2px -2px 6px rgba(255,255,255,0.7)"
+  },
+  "transitions": {
+    "default": "all 0.2s ease",
+    "fast": "all 0.15s ease",
+    "slow": "all 0.35s ease",
+    "spring": "all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1)"
+  }
+}
